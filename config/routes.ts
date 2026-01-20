@@ -42,6 +42,16 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/laptrinhweb-03',
+		name: 'Lập trình web 03',
+		component: './LapTrinhWeb03/index.tsx',
+	},
+	{
+		path: '/laptrinhweb-04',
+		name: 'Lập trình web 04',
+		component: './LapTrinhWeb04/index.tsx',
+	},
 
 	// DANH MUC HE THONG
 	// {
