@@ -43,7 +43,7 @@
 		component: './TodoList',
 	},
 	{
-		path: '/laptrinhweb-03',
+		path: '/laptrinhweb-02',
 		name: 'Lập trình web 03',
 		component: './LapTrinhWeb03/index.tsx',
 	},
