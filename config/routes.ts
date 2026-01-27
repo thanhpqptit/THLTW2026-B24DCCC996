@@ -52,6 +52,11 @@
 		name: 'Lập trình web 04',
 		component: './LapTrinhWeb04/index.tsx',
 	},
+	{
+		path: '/baitap01',
+		name: 'Bài tập 01',
+		component: './BaiTap01/index.tsx',
+	},
 
 	// DANH MUC HE THONG
 	// {
