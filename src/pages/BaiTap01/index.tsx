@@ -40,40 +40,6 @@ const BaiTap01 = () => {
 			dataIndex: 'quantity',
 			width: 200,
 		},
-		{
-			title: 'Thao tác',
-			width: 200,
-			align: 'center',
-			render: (value, record) => (
-				<>
-					<Popconfirm
-						title='Bạn có chắc chắn muốn xóa sản phẩm này không?'
-						onConfirm={() => {
-							const danhSachSanPhamMoi = danhSachSanPham.filter((item) => item.id !== record.id);
-							setDanhSachSanPham(danhSachSanPhamMoi);
-							// alert('Xóa sản phẩm thành công!');
-							message.info('Xóa sản phẩm thành công!');
-						}}
-						// onCancel={cancel}
-						okText='Có'
-						cancelText='Không'
-					>
-						<a href='#'>Xóa</a>
-					</Popconfirm>
-					<a
-						onClick={() => {
-							setOpen(true);
-							setSanPhamDangSua(record);
-							bienThamChieuForm.setFieldsValue(record);
-						}}
-						style={{ marginLeft: 8 }}
-						href='#'
-					>
-						Sửa
-					</a>
-				</>
-			),
-		},
 	];
 
 	return (
